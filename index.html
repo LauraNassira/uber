@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uber Explorer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-car"></i> Uber Explorer</h1>
+            <p>Ferramenta para desenvolvedores explorarem os recursos da API da Uber</p>
+        </header>
+
+        <main>
+            <section class="search-section">
+                <h2>Consulta de Produtos</h2>
+                <div class="search-card">
+                    <div class="search-options">
+                        <label class="checkbox-option">
+                            <input type="checkbox" id="cityCheckbox" checked>
+                            <span>Cidade</span>
+                        </label>
+                        <label class="checkbox-option">
+                            <input type="checkbox" id="countryCheckbox" checked>
+                            <span>País</span>
+                        </label>
+                    </div>
+                    
+                    <div class="location-info">
+                        <div class="location-item">
+                            <strong>São Paulo</strong>
+                            <span>Cidade</span>
+                        </div>
+                        <div class="location-item">
+                            <strong>Brasil</strong>
+                            <span>País</span>
+                        </div>
+                    </div>
+
+                    <button class="search-btn" id="searchBtn">
+                        <i class="fas fa-search"></i> Buscar Produtos
+                    </button>
+
+                    <div id="loading" class="loading" style="display: none;">
+                        <div class="spinner"></div>
+                        <p>Buscando produtos disponíveis...</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="results-section" id="resultsSection" style="display: none;">
+                <h2>Produtos Encontrados</h2>
+                <div id="productsContainer" class="products-grid">
+                    <!-- Produtos serão carregados aqui via JavaScript -->
+                </div>
+            </section>
+
+            <section class="links-section">
+                <div class="links-grid">
+                    <div class="link-card">
+                        <h3>Links Rápidos</h3>
+                        <ul>
+                            <li><a href="#"><i class="fas fa-search"></i> Consulta</a></li>
+                            <li><a href="#"><i class="fas fa-cube"></i> Produtos</a></li>
+                            <li><a href="#"><i class="fas fa-tools"></i> Recursos</a></li>
+                            <li><a href="#"><i class="fas fa-book"></i> Documentação</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="link-card">
+                        <h3>Recursos</h3>
+                        <ul>
+                            <li><a href="#"><i class="fas fa-code"></i> Documentação da API</a></li>
+                            <li><a href="#"><i class="fas fa-laptop-code"></i> Exemplos de Código</a></li>
+                            <li><a href="#"><i class="fas fa-graduation-cap"></i> Tutoriais</a></li>
+                            <li><a href="#"><i class="fas fa-question-circle"></i> FAQ</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2023 Uber Technologies Inc.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
